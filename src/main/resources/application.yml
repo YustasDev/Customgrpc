@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: customgrpc
+
+grpc:
+  server:
+    port: 8090
+
+
+logging:
+  file:
+    name: data.log
+  level:
+    root: INFO
+    com.example.carpetvoting: DEBUG
+  pattern:
+    file: '%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n'
+
